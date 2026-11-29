@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "companies": {
   "MU": {
    "ticker": "MU",
@@ -60,8 +60,8 @@
    "last_mention": "2026-06-04",
    "count": 1,
    "source": "whatsapp-seed",
-   "price": 171.55,
-   "change_pct": 6.18,
+   "price": 171.57,
+   "change_pct": 6.2,
    "currency": "USD",
    "yh": "ARM"
   },
@@ -1524,5 +1524,5 @@
    "currency": "GBp"
   }
  },
- "price_asof": "2026-11-28 15:01 UTC"
+ "price_asof": "2026-11-29 15:02 UTC"
 }
