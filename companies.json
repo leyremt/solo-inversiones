@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "companies": {
   "MU": {
    "ticker": "MU",
@@ -1070,8 +1070,8 @@
    "last_mention": "2026-06-24",
    "count": 1,
    "source": "telegram",
-   "price": null,
-   "change_pct": null,
+   "price": 3.62,
+   "change_pct": 0.84,
    "currency": "USD",
    "yh": "TEF"
   },
@@ -1540,5 +1540,5 @@
    "currency": "USD"
   }
  },
- "price_asof": "2026-12-05 15:12 UTC"
+ "price_asof": "2026-12-06 15:14 UTC"
 }
