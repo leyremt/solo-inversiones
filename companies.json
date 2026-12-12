@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "companies": {
   "MU": {
    "ticker": "MU",
@@ -494,8 +494,8 @@
    "source": "whatsapp-seed",
    "fh": "CMOPF",
    "yh": "CMOPF",
-   "price": 65.69,
-   "change_pct": -3.15,
+   "price": 65.0,
+   "change_pct": -4.17,
    "currency": "USD"
   },
   "PRY": {
@@ -863,8 +863,8 @@
    "count": 1,
    "source": "telegram",
    "yh": "IFNNY",
-   "price": 48.92,
-   "change_pct": -3.42,
+   "price": 48.94,
+   "change_pct": -3.38,
    "currency": "USD"
   },
   "SMNEY": {
@@ -1055,8 +1055,8 @@
    "count": 2,
    "source": "telegram",
    "yh": "DANOY",
-   "price": 14.6,
-   "change_pct": -2.41,
+   "price": 14.55,
+   "change_pct": -2.74,
    "currency": "USD"
   },
   "TEF": {
@@ -1540,5 +1540,5 @@
    "currency": "USD"
   }
  },
- "price_asof": "2026-12-11 22:52 UTC"
+ "price_asof": "2026-12-12 21:32 UTC"
 }
