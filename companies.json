@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "companies": {
   "MU": {
    "ticker": "MU",
@@ -494,8 +494,8 @@
    "source": "whatsapp-seed",
    "fh": "CMOPF",
    "yh": "CMOPF",
-   "price": 60.99,
-   "change_pct": 0.38,
+   "price": 60.78,
+   "change_pct": 0.03,
    "currency": "USD"
   },
   "PRY": {
@@ -1540,5 +1540,5 @@
    "currency": "USD"
   }
  },
- "price_asof": "2026-12-19 11:29 UTC"
+ "price_asof": "2026-12-20 11:37 UTC"
 }
