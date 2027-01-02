@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "companies": {
   "MU": {
    "ticker": "MU",
@@ -1531,8 +1531,8 @@
    "who": "El grupo",
    "ctx": "Recompra de acciones a precio mínimo de 2.05$ con potencial de rentabilidad de 20 a 50$",
    "first_seen": "2026-12-02",
-   "last_mention": "2026-12-17",
-   "count": 3,
+   "last_mention": "2027-01-02",
+   "count": 4,
    "source": "telegram",
    "yh": "SEER",
    "price": 1.77,
@@ -1540,5 +1540,5 @@
    "currency": "USD"
   }
  },
- "price_asof": "2027-01-01 14:29 UTC"
+ "price_asof": "2027-01-02 13:00 UTC"
 }
